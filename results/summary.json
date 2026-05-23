@@ -1,0 +1,32 @@
+{
+  "count": 281,
+  "config": {
+    "dataset": "qmsum",
+    "source": "Yale-LILY/QMSum",
+    "split": "test",
+    "rag": "naive",
+    "retrieval_scope": "within_meeting_transcript",
+    "top_k": 8,
+    "chunk_size": 900,
+    "chunk_overlap": 120,
+    "model_name": "gemma2:2b",
+    "embedding_model": "all-MiniLM-L6-v2",
+    "metrics": [
+      "R-L",
+      "Faith.",
+      "Rel.",
+      "G-Sem",
+      "EM/DR",
+      "Tok"
+    ],
+    "em_dr_applicable": false
+  },
+  "metrics": {
+    "R-L": 0.11457949457721778,
+    "Faith.": 0.7170106761565836,
+    "Rel.": 0.6868327402135231,
+    "G-Sem": 0.7359430604982207,
+    "EM/DR": null,
+    "Tok": 175.26690391459076
+  }
+}
